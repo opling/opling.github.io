@@ -1,7 +1,7 @@
 ---
 title: 12-й семинар
 excerpt: 
-image: assets/header_seminar12.jpg
+feature_image: /assets/header_seminar12.jpg
 aside: false
 ---
 
